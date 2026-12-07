@@ -1,6 +1,10 @@
 <div align="left">
 
-# Hi, I'm Anirudh.
+<div align="left">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1000&color=EDEDED&background=00000000&vCenter=true&width=650&lines=Hi%2C+I'm+Anirudh.;Full-Stack+Developer+%E2%80%A2+Cloud+%26+DevOps;MERN+Stack+%7C+AWS+%7C+Docker+%7C+Kubernetes)](https://anirudht.vercel.app)
+
+</div>
 
 **Full-Stack Developer • Cloud & DevOps** · B.Tech IT Graduate · Available for roles
 
