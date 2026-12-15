@@ -40,7 +40,7 @@ Website        https://anirudht.vercel.app
 
 ## Tech Stack
 
-**01 // Frontend Architecture**
+**Frontend Architecture**
 
 ![React](https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-0A0A0A?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -52,7 +52,7 @@ Website        https://anirudht.vercel.app
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-0A0A0A?style=flat-square&logo=bootstrap&logoColor=7952B3)
 ![Angular](https://img.shields.io/badge/Angular-0A0A0A?style=flat-square&logo=angular&logoColor=DD0031)
 
-**02 // Backend & Databases**
+**Backend & Databases**
 
 ![Node.js](https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=339933)
 ![Express.js](https://img.shields.io/badge/Express.js-0A0A0A?style=flat-square&logo=express&logoColor=white)
@@ -62,7 +62,7 @@ Website        https://anirudht.vercel.app
 ![Vercel](https://img.shields.io/badge/Vercel-0A0A0A?style=flat-square&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-0A0A0A?style=flat-square&logo=render&logoColor=white)
 
-**03 // Cloud, DevOps & IaC**
+**Cloud, DevOps & IaC**
 
 ![AWS](https://img.shields.io/badge/AWS-0A0A0A?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![Linux](https://img.shields.io/badge/Linux-0A0A0A?style=flat-square&logo=linux&logoColor=FCC624)
