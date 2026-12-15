@@ -1,10 +1,6 @@
 <div align="left">
 
-<div align="left">
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1000&color=EDEDED&background=00000000&vCenter=true&width=650&lines=Hi%2C+I'm+Anirudh.;Full-Stack+Developer+%E2%80%A2+Cloud+%26+DevOps;MERN+Stack+%7C+AWS+%7C+Docker+%7C+Kubernetes)](https://anirudht.vercel.app)
-
-</div>
 
 **Full-Stack Developer • Cloud & DevOps** · B.Tech IT Graduate · Available for roles
 
@@ -34,6 +30,7 @@ Website        https://anirudht.vercel.app
 
 | Project | Focus | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **RankRadar** | AI SEO auditing & Google keyword rank tracking | `React` `TypeScript` `Node.js` `MongoDB` `Playwright` `Gemini` | [Live Demo](https://rankradar.vercel.app/) · [Repo](https://github.com/anirudht2025/rankradar) |
 | **JobTrack** | Application, interview & follow-up tracker | `React` `Node.js` `Express.js` `MongoDB` | [Live Demo](https://jobtrack-eta-six.vercel.app/) · [Repo](https://github.com/anirudht2025/jobtrack-client) |
 | **BookBazaar** | Full-stack online bookstore | `React` `Node.js` `Express.js` `MongoDB` | [Live Demo](https://bookbazaar-psi.vercel.app/) · [Repo](https://github.com/anirudht2025/bookbazaar) |
 | **Infrastructure as Code** | Automated AWS VPC, subnets & gateways | `Terraform` `AWS VPC` `IaC` | [Repo](https://github.com/anirudht2025/terraform-aws-3tier-architecture) |
