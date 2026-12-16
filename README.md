@@ -4,10 +4,18 @@
 
 **Full-Stack Developer • Cloud & DevOps** · B.Tech IT Graduate · Available for roles
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-anirudht.vercel.app-0A0A0A?style=flat-square&logo=vercel&logoColor=white)](https://anirudht.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anirudht2026/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-iamanirudh-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/iamanirudh/)
-[![Email](https://img.shields.io/badge/Email-iamanirudh2902@gmail.com-10B981?style=flat-square&logo=gmail&logoColor=white)](mailto:iamanirudh2902@gmail.com)
+<a href="https://anirudht.vercel.app" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Portfolio-anirudht.vercel.app-0A0A0A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/anirudht2026/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://leetcode.com/u/iamanirudh/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/LeetCode-iamanirudh-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+<a href="mailto:iamanirudh2902@gmail.com" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Email-iamanirudh2902@gmail.com-10B981?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
 
