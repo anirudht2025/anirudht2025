@@ -4,8 +4,6 @@
 
 **Full-Stack Developer • Cloud & DevOps** · `B.Tech IT` · `Available for roles`
 
-<br />
-
 </div>
 
 ---
