@@ -1,8 +1,10 @@
 <div align="left">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1000&color=EDEDED&background=00000000&vCenter=true&width=650&lines=Hi%2C+I'm+Anirudh.;Full-Stack+Developer+%E2%80%A2+Cloud+%26+DevOps;MERN+Stack+%7C+AWS+%7C+Docker+%7C+Kubernetes)](https://anirudht.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1000&color=10B981&background=00000000&vCenter=true&width=680&lines=Hi%2C+I'm+Anirudh.;Full-Stack+Developer+%E2%80%A2+Cloud+%26+DevOps;MERN+Stack+%7C+AWS+%7C+Docker+%7C+Kubernetes)](https://anirudht.vercel.app)
 
-**Full-Stack Developer • Cloud & DevOps** · B.Tech IT Graduate · Available for roles
+**Full-Stack Developer • Cloud & DevOps** · `B.Tech IT` · `Available for roles`
+
+<br />
 
 <a href="https://anirudht.vercel.app" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/Portfolio-anirudht.vercel.app-0A0A0A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -21,35 +23,37 @@
 
 ---
 
-I’m an IT graduate with a **B.Tech in Information Technology**, focused on building modern full-stack web applications with **React, Node.js, Express.js, and MongoDB**, while expanding my engineering skills in **Cloud & DevOps** (`AWS`, `Docker`, `Kubernetes`, `Terraform`).
+### About
 
-```text
+I’m an IT graduate with a **B.Tech in Information Technology**, focused on building modern full-stack web applications with **React, TypeScript, Node.js, Express.js, and MongoDB**, while automating cloud infrastructure with **AWS, Docker, Kubernetes, and Terraform**.
+
+```yaml
 SYSTEM // PROFILE
-────────────────────────────────────────
-Degree         B.Tech Information Technology
-Primary Stack  MERN • AWS • Kubernetes
-Availability   Open to Roles
-Website        https://anirudht.vercel.app
+────────────────────────────────────────────────────
+degree        : B.Tech in Information Technology
+primary_stack : React · TypeScript · Node.js · MongoDB
+cloud_devops  : AWS · Linux · Docker · Kubernetes · Terraform
+availability  : Open to Full-Stack & Cloud/DevOps roles
+portfolio     : https://anirudht.vercel.app
 ```
 
 ---
 
-## Featured Projects
+### Featured Projects
 
-| Project | Focus | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **RankRadar** | AI SEO auditing & Google keyword rank tracking | `React` `TypeScript` `Node.js` `MongoDB` `Playwright` `Gemini` | [Live Demo](https://rankradar.vercel.app/) · [Repo](https://github.com/anirudht2025/rankradar) |
-| **JobTrack** | Application, interview & follow-up tracker | `React` `Node.js` `Express.js` `MongoDB` | [Live Demo](https://jobtrack-eta-six.vercel.app/) · [Repo](https://github.com/anirudht2025/jobtrack-client) |
-| **BookBazaar** | Full-stack online bookstore | `React` `Node.js` `Express.js` `MongoDB` | [Live Demo](https://bookbazaar-psi.vercel.app/) · [Repo](https://github.com/anirudht2025/bookbazaar) |
-| **Infrastructure as Code** | Automated AWS VPC, subnets & gateways | `Terraform` `AWS VPC` `IaC` | [Repo](https://github.com/anirudht2025/terraform-aws-3tier-architecture) |
-| **Cloud-Native CI/CD** | Rolling deploys, health checks & observability | `Jenkins` `Docker` `Kubernetes` `Prometheus` `Grafana` | [Repo](https://github.com/anirudht2025/cicd-task-app) |
+| # | Project | Focus | Stack | Links |
+| :---: | :--- | :--- | :--- | :--- |
+| `01` | **RankRadar** | AI SEO auditing & Google keyword rank tracking | `React` `TypeScript` `Node.js` `MongoDB` `Playwright` `Gemini` | [Live](https://rankradar.vercel.app/) · [Repo](https://github.com/anirudht2025/rankradar) |
+| `02` | **JobTrack** | Application, interview & follow-up tracker | `React` `Node.js` `Express.js` `MongoDB` | [Live](https://jobtrack-eta-six.vercel.app/) · [Repo](https://github.com/anirudht2025/jobtrack-client) |
+| `03` | **BookBazaar** | Full-stack online bookstore | `React` `Node.js` `Express.js` `MongoDB` | [Live](https://bookbazaar-psi.vercel.app/) · [Repo](https://github.com/anirudht2025/bookbazaar) |
+| `04` | **AWS 3-Tier IaC** | Automated AWS VPC, subnets & gateways | `Terraform` `AWS VPC` `IaC` | [Repo](https://github.com/anirudht2025/terraform-aws-3tier-architecture) |
+| `05` | **Cloud-Native CI/CD** | Rolling deploys, health checks & observability | `Jenkins` `Docker` `Kubernetes` `Prometheus` `Grafana` | [Repo](https://github.com/anirudht2025/cicd-task-app) |
 
 ---
 
-## Tech Stack
+### Tech Stack
 
-**Frontend Architecture**
-
+#### `01` · Frontend Architecture
 ![React](https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-0A0A0A?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=3178C6)
@@ -60,8 +64,7 @@ Website        https://anirudht.vercel.app
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-0A0A0A?style=flat-square&logo=bootstrap&logoColor=7952B3)
 ![Angular](https://img.shields.io/badge/Angular-0A0A0A?style=flat-square&logo=angular&logoColor=DD0031)
 
-**Backend & Databases**
-
+#### `02` · Backend & Databases
 ![Node.js](https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=339933)
 ![Express.js](https://img.shields.io/badge/Express.js-0A0A0A?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=47A248)
@@ -70,8 +73,7 @@ Website        https://anirudht.vercel.app
 ![Vercel](https://img.shields.io/badge/Vercel-0A0A0A?style=flat-square&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-0A0A0A?style=flat-square&logo=render&logoColor=white)
 
-**Cloud, DevOps & IaC**
-
+#### `03` · Cloud, DevOps & IaC
 ![AWS](https://img.shields.io/badge/AWS-0A0A0A?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![Linux](https://img.shields.io/badge/Linux-0A0A0A?style=flat-square&logo=linux&logoColor=FCC624)
 ![Docker](https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=2496ED)
